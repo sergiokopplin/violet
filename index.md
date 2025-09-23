@@ -10,7 +10,7 @@ title: Home
   <p>
     Emma Abraham<br>
     B.S. Computer Science<br>
-    Cybersecurity Minor
+    Cybersecurity and Artificial IntelligenceMinor
   </p>
 
   <nav>
@@ -34,12 +34,23 @@ title: Home
 <section class="content">
   
   <h2>About Me</h2>
-  <p>I'm a junior undergraduate student at Clemson University.<br> 
-  I'm currently pursuing a B.S. in Computer Science with a minor in Cybersecurity.</p>
+  <p>I'm a senior undergraduate student at Clemson University.<br> 
+  I'm currently pursuing a B.S. in Computer Science with a minor in Cybersecurity and Artificial Intelligence.</p>
 
   <hr>
 
   <h2>Experience</h2>
+
+  <h3>Network Operations Intern</h3>
+  <strong>Duration:</strong> August 2025 - Present<br>
+  <strong>Responsibilities:</strong>
+  <ul style="list-style-type:circle;">
+      <li>Improved the NOC website’s readability, navigation, and accessibility using JavaScript, Python, HTML, and CSS, making it</li> 
+      <li>easier for 20 NOC staff to quickly access critical resources.</li>
+      <li>Collaborated with a 3-intern team and 20 NOC staff, utilizing tools and APIs such as Netdisco, Cisco Catalyst Center, </li>
+      <li>and Splunk to enhance monitoring, streamline troubleshooting, and deliver more efficient network solutions.</li>
+  </ul>
+  <p><strong>Skills:</strong> JavaScript, Python, HTML</p>
 
   <h3>Student Assistant V at Clemson University</h3>
   <strong>Duration:</strong> June 2024 - Present<br>
