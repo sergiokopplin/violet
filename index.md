@@ -10,7 +10,7 @@ title: Home
   <p>
     Emma Abraham<br>
     B.S. Computer Science<br>
-    Cybersecurity and Artificial IntelligenceMinor
+    Cybersecurity and Artificial Intelligence Minor
   </p>
 
   <nav>
