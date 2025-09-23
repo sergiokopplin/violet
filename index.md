@@ -23,7 +23,7 @@ title: Home
   </nav>
 
   <p>
-    <strong>Programing Languages:</strong> C, C++, Java
+    <strong>Programing Languages:</strong> C, C++, Java, JavaScript, Python
   </p>
 
   <p>
