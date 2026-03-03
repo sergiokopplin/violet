@@ -16,3 +16,41 @@
 
 .content p strong
   font-weight: 600
+
+.layout-wrapper
+  display: flex
+  gap: 40px
+  align-items: flex-start
+
+.skills-sidebar
+  width: 180px
+  flex-shrink: 0
+  position: sticky
+  top: 50px
+
+  h2
+    font-size: 1.2em
+    margin-bottom: 15px
+    color: $gama
+
+  h3
+    font-size: 0.95em
+    margin-top: 20px
+    margin-bottom: 8px
+    color: $alpha
+    text-transform: uppercase
+    letter-spacing: 0.05em
+
+  ul
+    list-style: none
+    padding: 0
+    margin: 0
+
+  ul li
+    font-size: 0.85em
+    padding: 4px 0
+    color: $beta
+    border-bottom: 1px solid rgba(255,255,255,0.07)
+
+  @media #{$below}
+    display: none
