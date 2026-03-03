@@ -15,10 +15,10 @@ title: Home
 
   <nav>
     <ul>
-      <li><a href="https://www.linkedin.com/in/emma-a-abraham/">LinkedIn</a></li>
-      <li><a href="https://github.com/emmaabraham04">Github</a></li>
-      <li><a href="mailto:emmaabraham2004@gmail.com">Email</a></li>
-      <li><a href="EmmaAbrahamResume.pdf">Resume</a></li>
+      <li><a href="https://www.linkedin.com/in/emma-a-abraham/"><strong>LinkedIn</strong></a></li>
+      <li><a href="https://github.com/emmaabraham04"><strong>Github</strong></a></li>
+      <li><a href="mailto:emmaabraham2004@gmail.com"><strong>Email</strong></a></li>
+      <li><a href="EmmaAbrahamResume.pdf"><strong>Resume</strong></a></li>
     </ul>
   </nav>
 
