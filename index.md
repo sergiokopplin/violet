@@ -23,11 +23,10 @@ title: Home
   </nav>
 
   <p>
-    <strong>Programing Languages:</strong> C, C++, Java, JavaScript, Python
-  </p>
-
-  <p>
-    <strong>Learning:</strong> Python, HTML
+    <strong>Skipps:</strong> Object Oriented Programming, Microsoft Oﬃce, Visual Studio Code, HTML, ServiceNow, Cherwell, Programming
+Language C, C++, Java, SQL DBMS, Python, JavaScript, Github, Git, Wireshark, Prolog Terminal usage, Postman, Agile,
+Scrum, AWS Cloud Services, Pandas, Jupyter, HPC (Palmetto Cluster), LLMs, Scikit-learn, Leadership, Organization,
+Communication
   </p>
 </header>
 
