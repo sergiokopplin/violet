@@ -1,15 +1,15 @@
 .content
+  .content
   @media #{$below}
     font-size: 16px
-    max-width: 650px
+    max-width: 450px
     margin-top: 50px
     border-top: 1px solid #382640
     padding: 40px 0 100px
 
   @media #{$above}
-    margin-left: 250px
     font-size: 16px
-    max-width: 650px
+    max-width: 450px  
 
 .content p
   margin-bottom: 30px
@@ -21,6 +21,12 @@
   display: flex
   gap: 40px
   align-items: flex-start
+
+  @media #{$above}
+    margin-left: 250px    /* same offset as .content already uses */
+
+  @media #{$below}
+    flex-direction: column
 
 .skills-sidebar
   width: 180px
