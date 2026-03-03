@@ -47,7 +47,7 @@ Communication
         <li>Collaborate with the Interactive Marketing team to develop and maintain responsive web interfaces for corporate website and intranet properties.</li>
         <li>Assist in testing, debugging, and optimizing the existing codebase to ensure cross-browser compatibility and adherence to web standards</li>
     </ul>
-    <p><strong>Skills:</strong> Excel, Communication, and</p>
+    <p><strong>Skills:</strong> Excel, Communication, and Time Management</p>
 
   <h3>Network Operations Intern</h3>
   <strong>Duration:</strong> August 2025 - December 2025<br>
