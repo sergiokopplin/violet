@@ -44,12 +44,10 @@ Communication
     <strong>Duration:</strong> Janurary 2025 - Present<br>
     <strong>Responsibilities:</strong>
     <ul style="list-style-type:circle;">
-        <li>Collaborate with the Interactive Marketing team to develop and maintain responsive web interfaces</li> 
-        <li> for corporate website and intranet properties.</li>
+        <li>Collaborate with the Interactive Marketing team to develop and maintain responsive web interfaces for corporate website and intranet properties.</li>
         <li>Assist in testing, debugging, and optimizing the existing codebase to ensure cross-browser compatibility and adherence to web standards</li>
-        <li>and Splunk to enhance monitoring, streamline troubleshooting, and deliver more efficient network solutions.</li>
     </ul>
-    <p><strong>Skills:</strong> JavaScript, Python, HTML</p>
+    <p><strong>Skills:</strong> Excel, Communication, and</p>
 
   <h3>Network Operations Intern</h3>
   <strong>Duration:</strong> August 2025 - December 2025<br>
