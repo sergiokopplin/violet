@@ -53,10 +53,8 @@ Communication
   <strong>Duration:</strong> August 2025 - December 2025<br>
 <strong>Responsibilities:</strong>
   <ul style="list-style-type:circle;">
-      <li>Improved the NOC website’s readability, navigation, and accessibility using JavaScript, Python, HTML, and CSS, making it</li> 
-      <li>easier for 20 NOC staff to quickly access critical resources.</li>
-      <li>Collaborated with a 3-intern team and 20 NOC staff, utilizing tools and APIs such as Netdisco, Cisco Catalyst Center, </li>
-      <li>and Splunk to enhance monitoring, streamline troubleshooting, and deliver more efficient network solutions.</li>
+      <li>Improved the NOC website’s readability, navigation, and accessibility using JavaScript, Python, HTML, and CSS, making it easier for 20 NOC staff to quickly access critical resources.</li>
+      <li>Collaborated with a 3-intern team and 20 NOC staff, utilizing tools and APIs such as Netdisco, Cisco Catalyst Center, and Splunk to enhance monitoring, streamline troubleshooting, and deliver more efficient network solutions.</li>
   </ul>
   <p><strong>Skills:</strong> JavaScript, Python, HTML</p>
 
