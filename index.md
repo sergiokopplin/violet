@@ -40,9 +40,20 @@ Communication
 
   <h2>Experience</h2>
 
+  <h3>Web Development and Design Intern</h3>
+    <strong>Duration:</strong> Janurary 2025 - Present<br>
+    <strong>Responsibilities:</strong>
+    <ul style="list-style-type:circle;">
+        <li>Collaborate with the Interactive Marketing team to develop and maintain responsive web interfaces</li> 
+        <li> for corporate website and intranet properties.</li>
+        <li>Assist in testing, debugging, and optimizing the existing codebase to ensure cross-browser compatibility and adherence to web standards</li>
+        <li>and Splunk to enhance monitoring, streamline troubleshooting, and deliver more efficient network solutions.</li>
+    </ul>
+    <p><strong>Skills:</strong> JavaScript, Python, HTML</p>
+
   <h3>Network Operations Intern</h3>
-  <strong>Duration:</strong> August 2025 - Present<br>
-  <strong>Responsibilities:</strong>
+  <strong>Duration:</strong> August 2025 - December 2025<br>
+<strong>Responsibilities:</strong>
   <ul style="list-style-type:circle;">
       <li>Improved the NOC website’s readability, navigation, and accessibility using JavaScript, Python, HTML, and CSS, making it</li> 
       <li>easier for 20 NOC staff to quickly access critical resources.</li>
