@@ -135,10 +135,6 @@ title: Home
 
 <div class="layout-wrapper">
 
-<section class="content">
-  ... all your existing content ...
-</section>
-
 <aside class="skills-sidebar">
   <h2>Skills</h2>
 
