@@ -21,13 +21,6 @@ title: Home
       <li><a href="EmmaAbrahamResume.pdf">Resume</a></li>
     </ul>
   </nav>
-
-  <p>
-    <strong>Skills:</strong> Object Oriented Programming, Microsoft Oﬃce, Visual Studio Code, HTML, ServiceNow, Cherwell, Programming
-Language C, C++, Java, SQL DBMS, Python, JavaScript, Github, Git, Wireshark, Prolog Terminal usage, Postman, Agile,
-Scrum, AWS Cloud Services, Pandas, Jupyter, HPC (Palmetto Cluster), LLMs, Scikit-learn, Leadership, Organization,
-Communication
-  </p>
 </header>
 
 <section class="content">
@@ -140,3 +133,47 @@ Communication
   GitHub.<br>
   <strong>Skills:</strong> Web Design</p>
 
+<div class="layout-wrapper">
+
+<section class="content">
+  ... all your existing content ...
+</section>
+
+<aside class="skills-sidebar">
+  <h2>Skills</h2>
+
+  <h3>Languages</h3>
+  <ul>
+    <li>C</li>
+    <li>C++</li>
+    <li>Java</li>
+    <li>JavaScript</li>
+    <li>Python</li>
+    <li>HTML / CSS</li>
+  </ul>
+
+  <h3>Tools</h3>
+  <ul>
+    <li>Netdisco</li>
+    <li>Cisco Catalyst Center</li>
+    <li>Splunk</li>
+    <li>Slack</li>
+    <li>Cherwell</li>
+    <li>WordPress</li>
+    <li>Squarespace</li>
+    <li>Wix</li>
+    <li>Git / GitHub</li>
+  </ul>
+
+  <h3>Soft Skills</h3>
+  <ul>
+    <li>Leadership</li>
+    <li>Event Planning</li>
+    <li>Team Management</li>
+    <li>Communication</li>
+    <li>Problem Solving</li>
+    <li>Networking</li>
+  </ul>
+</aside>
+
+</div>
