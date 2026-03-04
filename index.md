@@ -174,4 +174,7 @@ title: Home
     </ul>
   </aside>
 
+<footer class="site-footer">
+    <p>Updated 2026 Emma Abraham · Clemson, SC</p>
+  </footer>
 </div>
