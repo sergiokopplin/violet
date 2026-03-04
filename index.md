@@ -173,8 +173,8 @@ title: Home
       <li>Networking</li>
     </ul>
   </aside>
+</div>
 
 <footer class="site-footer">
     <p>Updated 2026 Emma Abraham · Clemson, SC</p>
   </footer>
-</div>
