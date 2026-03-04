@@ -21,14 +21,6 @@ title: Home
       <li><a href="assets/files/EmmaAbrahamResume.pdf">Resume</a></li>
     </ul>
   </nav>
-
-  <p>
-    <strong>Programming Languages:</strong> C, C++, Java, JavaScript, Python
-  </p>
-
-  <p>
-    <strong>Learning:</strong> Python, HTML
-  </p>
 </header>
 
 <div class="layout-wrapper">
@@ -153,9 +145,11 @@ title: Home
     <ul>
       <li>Netdisco</li>
       <li>Cisco Catalyst Center</li>
+      <li>AWS</li>
       <li>Splunk</li>
       <li>Slack</li>
       <li>Cherwell</li>
+      <li>ServiceNow</li>
       <li>WordPress</li>
       <li>Squarespace</li>
       <li>Wix</li>
@@ -176,5 +170,5 @@ title: Home
 </div>
 
 <footer class="site-footer">
-    <p>Updated 2026 Emma Abraham · Clemson, SC</p>
+    <p>Updated 03-03-2026 by Emma Abraham · Clemson, SC</p>
   </footer>
