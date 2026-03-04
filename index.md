@@ -9,7 +9,6 @@ title: Home
 
   <p>
   <span class="my-name">Emma Abraham</span><br>
-  <br></br>
     B.S. Computer Science<br>
     Cybersecurity and Artificial Intelligence Minor
   </p>
