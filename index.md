@@ -4,7 +4,7 @@ title: Home
 ---
 <header>
   <div style="text-align: center;">
-    <img src="./Best.jpg" alt="Profile Picture" width="200" height="200" style="border-radius: 50%;">
+    <img src="./Best.jpg" alt="Profile Picture" width="200" height="200" style="border-radius: 50%;o bject-fit: cover; width: 200px; height: 200px;">
   </div>
 
   <p>
