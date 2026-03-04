@@ -21,7 +21,6 @@ title: Home
       <li><a href="EmmaAbrahamResume.pdf"><strong>Resume</strong></a></li>
     </ul>
   </nav>
-  </p>
 </header>
 
 <div class="layout-wrapper">
