@@ -1,0 +1,9 @@
+# humanstxt.org/
+
+# TEAM
+
+	Emma Abraham - Clemson, SC
+
+# TECHNOLOGY
+
+	HTML5, CSS3, Jekyll, Sass, GitHub Pages
