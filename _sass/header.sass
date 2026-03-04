@@ -1,9 +1,13 @@
 header
+  header
   width: 200px
   padding: 0 50px 150px 0
-  position: relative
+  position: sticky
+  top: 20px
   float: left
+  align-self: flex-start
   @media #{$below}
+    position: static
     float: none
     width: 100%
     padding: 0 0 30px 0
