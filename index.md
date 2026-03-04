@@ -145,7 +145,6 @@ title: Home
     <ul>
       <li>Netdisco</li>
       <li>Cisco Catalyst Center</li>
-      <li>AWS</li>
       <li>Splunk</li>
       <li>Slack</li>
       <li>Cherwell</li>
@@ -155,6 +154,15 @@ title: Home
       <li>Wix</li>
       <li>Git / GitHub</li>
       <li>Palmetto Cluster / HPC</li>
+      <li>Postman</li>
+      <li>Wireshark</li>
+      <li>AWS Cloud Services</li>
+      <li>Jupyter</li>
+      <li>Pandas</li>
+      <li>Scikit-learn</li>
+      <li>Visual Studio Code</li>
+      <li>Microsoft Office</li>
+      <li>SQL / DBMS</li>
     </ul>
 
     <h3>Soft Skills</h3>
@@ -165,6 +173,10 @@ title: Home
       <li>Communication</li>
       <li>Problem Solving</li>
       <li>Networking</li>
+      <li>Conflict Resolution</li>
+      <li>Adaptability</li>
+      <li>Attention to Detail</li>
+      <li>Organization</li>
     </ul>
   </aside>
 </div>
