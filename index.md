@@ -157,6 +157,7 @@ title: Home
       <li>Squarespace</li>
       <li>Wix</li>
       <li>Git / GitHub</li>
+      <li>Palmetto Clutter / HPC</li>
     </ul>
 
     <h3>Soft Skills</h3>
