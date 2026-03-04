@@ -138,6 +138,7 @@ title: Home
       <li>Java</li>
       <li>JavaScript</li>
       <li>Python</li>
+      <li>Dart</li>
       <li>HTML / CSS</li>
     </ul>
 
