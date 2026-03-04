@@ -9,6 +9,7 @@ title: Home
 
   <p>
   <span class="my-name">Emma Abraham</span><br>
+  <br></br>
     B.S. Computer Science<br>
     Cybersecurity and Artificial Intelligence Minor
   </p>
@@ -21,13 +22,6 @@ title: Home
       <li><a href="EmmaAbrahamResume.pdf"><strong>Resume</strong></a></li>
     </ul>
   </nav>
-
-  <p>
-    <strong>Programing Languages:</strong> C, C++, Java, JavaScript, Python
-  </p>
-
-  <p>
-    <strong>Learning:</strong> Python, HTML
   </p>
 </header>
 
