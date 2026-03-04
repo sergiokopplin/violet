@@ -28,11 +28,17 @@
     flex-direction: column
 
 .skills-sidebar
+  width: 180px
+  flex-shrink: 0
+  position: sticky
+  top: 50px
+
   @media #{$below}
     display: block
     width: 100%
     border-top: 1px solid #382640
     padding-top: 30px
+    position: static
 
   h2
     font-size: 1.2em
